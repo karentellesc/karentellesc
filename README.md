@@ -1,11 +1,15 @@
 # Oi, sou a Karen ☀️
 
-🎓 Estudante do 2º período de Análise e Desenvolvimento de Sistemas. 
+🎓 Estudante do 3º período de Análise e Desenvolvimento de Sistemas. 
 
 📚 Atualmente estudando: 
 - Arquitetura de Redes;
 - Programação Orientada a Objetos em C#;
 - Boas Práticas de Segurança da Informação;
+- Banco de Dados SQL;
+- HTML5;
+- CSS3;
+- JavaScript;
 
 
 🌎 Idiomas:
